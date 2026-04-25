@@ -1,0 +1,21 @@
+### Realizar login do estudante
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "teste@ucsal.edu.br"
+}
+
+###
+POST http://localhost:8080/api/evaluations
+Content-Type: application/json
+
+{
+  "student": {
+    "id": 1
+  },
+  "professor": {
+    "id": 1
+  },
+  "score": 3
+}
